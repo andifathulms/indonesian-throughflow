@@ -1,8 +1,8 @@
-export default function ArusPage() {
-  return (
-    <main className="min-h-screen bg-abyssal text-shelf p-8">
-      <h1 className="text-28 font-display">Arus Lintas</h1>
-      <p className="font-mono text-14 mt-4">The field, dial, ENSO switch and legend land here next.</p>
-    </main>
-  );
+import { isLocale } from '../../../lib/i18n/dictionary';
+import { notFound } from 'next/navigation';
+import { ArusExperience } from '../../../components/field/ArusExperience';
+
+export default function ArusPage({ params }: { params: { locale: string } }) {
+  if (!isLocale(params.locale)) notFound();
+  return <ArusExperience locale={params.locale} />;
 }
