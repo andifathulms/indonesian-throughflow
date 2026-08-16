@@ -30,6 +30,9 @@ export const datasetSchema = z.object({
   doi: z.string().min(1),
   source: z.string().url(),
   citation: z.string().min(1),
+  // Build provenance, e.g. flags a placeholder bundle generated without
+  // real OSCAR/bathymetry source files. Never set for a shipped release.
+  notes: z.string().optional(),
 });
 
 export const fieldLayerSchema = z.object({
