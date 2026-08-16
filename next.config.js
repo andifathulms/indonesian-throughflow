@@ -8,6 +8,11 @@ const basePath = process.env.NODE_ENV === 'production' ? `/${repoName}` : '';
 const nextConfig = {
   output: 'export',
   basePath,
+  env: {
+    // Lets client components build correct asset URLs for data/ under
+    // the production basePath — see components/field/loadAssets.ts.
+    NEXT_PUBLIC_BASE_PATH: basePath,
+  },
   images: { unoptimized: true },
   reactStrictMode: true,
 };
