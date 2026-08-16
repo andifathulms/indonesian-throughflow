@@ -2,13 +2,16 @@ import type { LandMask, LonLat, VelocityField } from './types';
 import { isWithinDomain, sampleVelocity } from './sample';
 import { isLand } from './mask';
 
-const METRES_PER_DEG_LAT = 111_320;
+export const METRES_PER_DEG_LAT = 111_320;
 
-function metresPerDegLon(latDeg: number): number {
+export function metresPerDegLon(latDeg: number): number {
   return METRES_PER_DEG_LAT * Math.cos((latDeg * Math.PI) / 180);
 }
 
-function velocityToDegPerStep(point: LonLat, uMps: number, vMps: number, stepSeconds: number): LonLat {
+// Converts an m/s velocity into a lon/lat displacement over stepSeconds.
+// Shared by streamline integration and particle advection so both move
+// through the same physical space consistently.
+export function velocityToDegPerStep(point: LonLat, uMps: number, vMps: number, stepSeconds: number): LonLat {
   const dLon = (uMps * stepSeconds) / metresPerDegLon(point.latDeg);
   const dLat = (vMps * stepSeconds) / METRES_PER_DEG_LAT;
   return { lonDeg: point.lonDeg + dLon, latDeg: point.latDeg + dLat };
