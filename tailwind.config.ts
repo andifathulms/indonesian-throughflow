@@ -1,4 +1,5 @@
 import type { Config } from 'tailwindcss';
+import { PALETTE } from './lib/palette';
 
 // Tokens sourced verbatim from DESIGN.md §1 (house layer) and §4 (colour).
 // Never use raw hex in components — reference these tokens instead.
@@ -8,15 +9,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        abyssal: '#0A1A24',
-        deep: '#12303F',
-        slope: '#1C4757',
-        shelf: '#2A6270',
-        land: '#1A1F1E',
-        contour: '#2E4A56',
-        'north-pacific': '#E8B44A',
-        'south-pacific': '#C4614A',
-        mooring: '#7FD4C1',
+        abyssal: PALETTE.abyssal,
+        deep: PALETTE.deep,
+        slope: PALETTE.slope,
+        shelf: PALETTE.shelf,
+        land: PALETTE.land,
+        contour: PALETTE.contour,
+        'north-pacific': PALETTE.northPacific,
+        'south-pacific': PALETTE.southPacific,
+        mooring: PALETTE.mooring,
       },
       fontFamily: {
         display: ['var(--font-bitter)', 'serif'],
