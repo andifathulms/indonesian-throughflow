@@ -1,0 +1,258 @@
+{
+  "dataset": {
+    "name": "OSCAR",
+    "version": "v2.0",
+    "doi": "10.5067/OSCAR-25F20",
+    "source": "https://podaac.jpl.nasa.gov/dataset/OSCAR_L4_OC_third-deg",
+    "citation": "ESR (Earth Space Research). OSCAR Third Degree Ocean Surface Currents (v2.0). NASA PO.DAAC.",
+    "notes": "PLACEHOLDER BUILD: packed from a synthetic stand-in field, not the real OSCAR dataset. Run scripts/fetch-data.ts with network access and re-run data:build before shipping."
+  },
+  "grid": {
+    "lonMinDeg": 95,
+    "lonMaxDeg": 145,
+    "latMinDeg": -15,
+    "latMaxDeg": 10,
+    "resolutionDeg": 0.25,
+    "widthPx": 201,
+    "heightPx": 101
+  },
+  "scale": {
+    "u": {
+      "min": -2,
+      "max": 2
+    },
+    "v": {
+      "min": -2,
+      "max": 2
+    }
+  },
+  "layers": [
+    {
+      "month": 1,
+      "enso": "el-nino",
+      "uFile": "field/1-el-nino-u.png",
+      "vFile": "field/1-el-nino-v.png"
+    },
+    {
+      "month": 1,
+      "enso": "neutral",
+      "uFile": "field/1-neutral-u.png",
+      "vFile": "field/1-neutral-v.png"
+    },
+    {
+      "month": 1,
+      "enso": "la-nina",
+      "uFile": "field/1-la-nina-u.png",
+      "vFile": "field/1-la-nina-v.png"
+    },
+    {
+      "month": 2,
+      "enso": "el-nino",
+      "uFile": "field/2-el-nino-u.png",
+      "vFile": "field/2-el-nino-v.png"
+    },
+    {
+      "month": 2,
+      "enso": "neutral",
+      "uFile": "field/2-neutral-u.png",
+      "vFile": "field/2-neutral-v.png"
+    },
+    {
+      "month": 2,
+      "enso": "la-nina",
+      "uFile": "field/2-la-nina-u.png",
+      "vFile": "field/2-la-nina-v.png"
+    },
+    {
+      "month": 3,
+      "enso": "el-nino",
+      "uFile": "field/3-el-nino-u.png",
+      "vFile": "field/3-el-nino-v.png"
+    },
+    {
+      "month": 3,
+      "enso": "neutral",
+      "uFile": "field/3-neutral-u.png",
+      "vFile": "field/3-neutral-v.png"
+    },
+    {
+      "month": 3,
+      "enso": "la-nina",
+      "uFile": "field/3-la-nina-u.png",
+      "vFile": "field/3-la-nina-v.png"
+    },
+    {
+      "month": 4,
+      "enso": "el-nino",
+      "uFile": "field/4-el-nino-u.png",
+      "vFile": "field/4-el-nino-v.png"
+    },
+    {
+      "month": 4,
+      "enso": "neutral",
+      "uFile": "field/4-neutral-u.png",
+      "vFile": "field/4-neutral-v.png"
+    },
+    {
+      "month": 4,
+      "enso": "la-nina",
+      "uFile": "field/4-la-nina-u.png",
+      "vFile": "field/4-la-nina-v.png"
+    },
+    {
+      "month": 5,
+      "enso": "el-nino",
+      "uFile": "field/5-el-nino-u.png",
+      "vFile": "field/5-el-nino-v.png"
+    },
+    {
+      "month": 5,
+      "enso": "neutral",
+      "uFile": "field/5-neutral-u.png",
+      "vFile": "field/5-neutral-v.png"
+    },
+    {
+      "month": 5,
+      "enso": "la-nina",
+      "uFile": "field/5-la-nina-u.png",
+      "vFile": "field/5-la-nina-v.png"
+    },
+    {
+      "month": 6,
+      "enso": "el-nino",
+      "uFile": "field/6-el-nino-u.png",
+      "vFile": "field/6-el-nino-v.png"
+    },
+    {
+      "month": 6,
+      "enso": "neutral",
+      "uFile": "field/6-neutral-u.png",
+      "vFile": "field/6-neutral-v.png"
+    },
+    {
+      "month": 6,
+      "enso": "la-nina",
+      "uFile": "field/6-la-nina-u.png",
+      "vFile": "field/6-la-nina-v.png"
+    },
+    {
+      "month": 7,
+      "enso": "el-nino",
+      "uFile": "field/7-el-nino-u.png",
+      "vFile": "field/7-el-nino-v.png"
+    },
+    {
+      "month": 7,
+      "enso": "neutral",
+      "uFile": "field/7-neutral-u.png",
+      "vFile": "field/7-neutral-v.png"
+    },
+    {
+      "month": 7,
+      "enso": "la-nina",
+      "uFile": "field/7-la-nina-u.png",
+      "vFile": "field/7-la-nina-v.png"
+    },
+    {
+      "month": 8,
+      "enso": "el-nino",
+      "uFile": "field/8-el-nino-u.png",
+      "vFile": "field/8-el-nino-v.png"
+    },
+    {
+      "month": 8,
+      "enso": "neutral",
+      "uFile": "field/8-neutral-u.png",
+      "vFile": "field/8-neutral-v.png"
+    },
+    {
+      "month": 8,
+      "enso": "la-nina",
+      "uFile": "field/8-la-nina-u.png",
+      "vFile": "field/8-la-nina-v.png"
+    },
+    {
+      "month": 9,
+      "enso": "el-nino",
+      "uFile": "field/9-el-nino-u.png",
+      "vFile": "field/9-el-nino-v.png"
+    },
+    {
+      "month": 9,
+      "enso": "neutral",
+      "uFile": "field/9-neutral-u.png",
+      "vFile": "field/9-neutral-v.png"
+    },
+    {
+      "month": 9,
+      "enso": "la-nina",
+      "uFile": "field/9-la-nina-u.png",
+      "vFile": "field/9-la-nina-v.png"
+    },
+    {
+      "month": 10,
+      "enso": "el-nino",
+      "uFile": "field/10-el-nino-u.png",
+      "vFile": "field/10-el-nino-v.png"
+    },
+    {
+      "month": 10,
+      "enso": "neutral",
+      "uFile": "field/10-neutral-u.png",
+      "vFile": "field/10-neutral-v.png"
+    },
+    {
+      "month": 10,
+      "enso": "la-nina",
+      "uFile": "field/10-la-nina-u.png",
+      "vFile": "field/10-la-nina-v.png"
+    },
+    {
+      "month": 11,
+      "enso": "el-nino",
+      "uFile": "field/11-el-nino-u.png",
+      "vFile": "field/11-el-nino-v.png"
+    },
+    {
+      "month": 11,
+      "enso": "neutral",
+      "uFile": "field/11-neutral-u.png",
+      "vFile": "field/11-neutral-v.png"
+    },
+    {
+      "month": 11,
+      "enso": "la-nina",
+      "uFile": "field/11-la-nina-u.png",
+      "vFile": "field/11-la-nina-v.png"
+    },
+    {
+      "month": 12,
+      "enso": "el-nino",
+      "uFile": "field/12-el-nino-u.png",
+      "vFile": "field/12-el-nino-v.png"
+    },
+    {
+      "month": 12,
+      "enso": "neutral",
+      "uFile": "field/12-neutral-u.png",
+      "vFile": "field/12-neutral-v.png"
+    },
+    {
+      "month": 12,
+      "enso": "la-nina",
+      "uFile": "field/12-la-nina-u.png",
+      "vFile": "field/12-la-nina-v.png"
+    }
+  ],
+  "bathymetry": {
+    "depthFile": "bathymetry/depth.png",
+    "landMaskFile": "bathymetry/land-mask.png",
+    "depthScale": {
+      "min": -8000,
+      "max": 0
+    },
+    "source": "GEBCO (placeholder — not yet fetched)",
+    "license": "public domain"
+  },
+  "sizeBudgetBytes": 2000000
+}
